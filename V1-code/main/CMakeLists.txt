@@ -1,0 +1,20 @@
+idf_component_register(
+    SRCS
+        "main.cpp"
+        "../hardware/Ili9341Display.cpp"
+        "../hardware/InputHardware.cpp"
+        "../game/Player.cpp"
+        "../game/Floor.cpp"
+        "../game/Enemy.cpp"
+        "../game/Bullet.cpp"
+        "../game/Rooms/Rooms.cpp"
+    INCLUDE_DIRS
+        "."
+        "../hardware"
+        "../game"
+        "../game/rooms"
+        "../assets"
+    REQUIRES
+        esp_lcd_ili9341
+        esp_timer
+)
